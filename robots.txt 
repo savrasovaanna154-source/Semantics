@@ -1,7 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /admin/
-Disallow: /temp/
-Disallow: /cache/
-
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://savrasovaanna154-source.github.io/Semantics/sitemap.xml
