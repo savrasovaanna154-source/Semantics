@@ -1,1 +1,65 @@
-Прайс-лист СибНоутС
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Прайс-лист — СибНоутСервис</title>
+  <style>
+    body { font-family: Arial, sans-serif; color: #1a202c; margin: 40px; line-height: 1.5; }
+    h1 { color: #1d4ed8; font-size: 28px; margin-bottom: 4px; }
+    h2 { font-size: 18px; margin-top: 24px; border-bottom: 2px solid #1d4ed8; padding-bottom: 4px; }
+    .sub { color: #4a5568; margin-bottom: 20px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    th, td { border: 1px solid #e2e8f0; padding: 8px 12px; text-align: left; }
+    th { background: #f4f6f9; }
+    .price { font-weight: 700; color: #1d4ed8; text-align: right; white-space: nowrap; }
+    .footer { margin-top: 32px; font-size: 12px; color: #4a5568; }
+  </style>
+</head>
+<body>
+  <h1>Прайс-лист</h1>
+  <div class="sub">Ремонт ноутбуков в Новосибирске — СибНоутСервис</div>
+
+  <p>
+    <strong>Адрес:</strong> г. Новосибирск, ул. Вокзальная магистраль, 16<br>
+    <strong>Филиал (Левый берег):</strong> пл. Карла Маркса, 7<br>
+    <strong>Телефон:</strong> +7 (383) 200-00-00<br>
+    <strong>Email:</strong> info@sibnoutservice.ru<br>
+    <strong>Часы работы:</strong> ежедневно 09:00–21:00<br>
+    <strong>Сайт:</strong> https://savrasovaanna154-source.github.io/Semantics/
+  </p>
+
+  <h2>Услуги и цены</h2>
+  <table>
+    <tr><th>Услуга</th><th>Стоимость</th></tr>
+    <tr><td>Диагностика ноутбука (при согласии на ремонт)</td><td class="price">0 ₽</td></tr>
+    <tr><td>Чистка системы охлаждения от пыли + замена термопасты</td><td class="price">от 1 200 ₽</td></tr>
+    <tr><td>Замена клавиатуры</td><td class="price">от 1 500 ₽</td></tr>
+    <tr><td>Замена экрана (матрицы)</td><td class="price">от 1 500 ₽</td></tr>
+    <tr><td>Ремонт разъёма питания / USB Type-C</td><td class="price">от 1 500 ₽</td></tr>
+    <tr><td>Замена аккумулятора (батареи)</td><td class="price">от 1 900 ₽</td></tr>
+    <tr><td>Ремонт петель и корпуса</td><td class="price">от 1 500 ₽</td></tr>
+    <tr><td>Установка SSD / увеличение ОЗУ + настройка ПО</td><td class="price">от 900 ₽</td></tr>
+    <tr><td>Ремонт материнской платы (пайка BGA, цепи питания)</td><td class="price">от 2 500 ₽</td></tr>
+    <tr><td>Восстановление после залития жидкостью</td><td class="price">от 2 500 ₽</td></tr>
+    <tr><td>Срочный выезд мастера на дом / в офис</td><td class="price">бесплатно*</td></tr>
+    <tr><td>Экспресс-ремонт модульных неисправностей</td><td class="price">за 60 минут</td></tr>
+  </table>
+  <p style="font-size:12px; color:#4a5568;">* бесплатно при согласии на ремонт</p>
+
+  <h2>Гарантии</h2>
+  <ul>
+    <li>Фиксированная цена до начала работ.</li>
+    <li>Официальный договор и акт приёма-передачи техники.</li>
+    <li>Гарантийный талон сроком до 12 месяцев.</li>
+    <li>Оригинальные комплектующие со склада в Новосибирске.</li>
+  </ul>
+
+  <h2>Ремонтируем бренды</h2>
+  <p>Asus, Lenovo, Apple MacBook, HP, Acer, MSI, Huawei, Honor, Dell, Samsung.</p>
+
+  <div class="footer">
+    Точную стоимость мастер называет после бесплатной диагностики.<br>
+    Прайс-лист носит информационный характер и не является публичной офертой.
+  </div>
+</body>
+</html>
