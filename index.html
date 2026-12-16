@@ -2,14 +2,15 @@
 <html lang="ru">
 <head>
   <!-- Google tag (gtag.js) -->
- <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PSZBDW7H"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PSZBDW7H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+
   <!-- Yandex.Metrika counter -->
-<script type="text/javascript">
+  <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
         m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
         m[i].l=1*new Date();
@@ -18,9 +19,9 @@
     })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115126137', 'ym');
 
     ym(115126137, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/115126137" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/115126137" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -28,6 +29,49 @@
   <meta name="description" content="Профессиональный ремонт ноутбуков в Новосибирске с гарантией до 1 года. Бесплатная диагностика и выезд мастера за 45 минут. Оригинальные запчасти в наличии!">
   <meta name="keywords" content="ремонт ноутбуков в новосибирске, сервисный центр ноутбуков, срочный ремонт ноутбуков, ремонт ноутбуков на дому, замена экрана ноутбука, чистка ноутбука от пыли, ремонт macbook новосибирск, диагностика ноутбука">
   <link rel="stylesheet" href="style.css">
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "СибНоутСервис",
+    "image": "https://savrasovaanna154-source.github.io/Semantics/images/hero-repair.webp",
+    "url": "https://savrasovaanna154-source.github.io/Semantics/",
+    "telephone": "+7-383-200-00-00",
+    "email": "info@sibnoutservice.ru",
+    "priceRange": "от 900 ₽",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Вокзальная магистраль, 16",
+      "addressLocality": "Новосибирск",
+      "addressRegion": "Новосибирская область",
+      "postalCode": "630004",
+      "addressCountry": "RU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 55.035,
+      "longitude": 82.921
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "09:00",
+      "closes": "21:00"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Услуги ремонта ноутбуков",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Замена экрана ноутбука"}, "price": "1500", "priceCurrency": "RUB"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Чистка от пыли и замена термопасты"}, "price": "1200", "priceCurrency": "RUB"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Ремонт материнской платы"}, "price": "2500", "priceCurrency": "RUB"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Установка SSD и апгрейд"}, "price": "900", "priceCurrency": "RUB"}
+      ]
+    }
+  }
+  </script>
 </head>
 <body>
 
@@ -80,33 +124,47 @@
         <h2>Популярные услуги и цены</h2>
         <p class="section__desc">Прозрачный прайс-лист без скрытых доплат. Точную стоимость мастер называет после бесплатной диагностики.</p>
         <div class="cards-grid">
-          <article class="card">
-            <img src="images/screen-replace.webp" alt="Замена разбитой матрицы экрана ноутбука" width="400" height="250" loading="lazy">
-            <h3>Замена экрана (матрицы) и клавиатуры</h3>
-            <p>Установка оригинальных IPS и OLED дисплеев, замена залитых или залипающих клавиатур за 40 минут.</p>
-            <p class="card__price">от 1 500 ₽</p>
+
+          <article class="card" itemscope itemtype="https://schema.org/Service">
+            <img src="images/screen-replace.webp" alt="Замена разбитой матрицы экрана ноутбука" width="400" height="250" loading="lazy" itemprop="image">
+            <h3 itemprop="name">Замена экрана (матрицы) и клавиатуры</h3>
+            <p itemprop="description">Установка оригинальных IPS и OLED дисплеев, замена залитых или залипающих клавиатур за 40 минут.</p>
+            <p class="card__price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <span itemprop="price" content="1500">от 1 500 ₽</span>
+              <meta itemprop="priceCurrency" content="RUB">
+            </p>
           </article>
 
-          <article class="card">
-            <img src="images/cooling-clean.webp" alt="Чистка системы охлаждения ноутбука от пыли и замена термопасты" width="400" height="250" loading="lazy">
-            <h3>Чистка системы охлаждения и замена термопасты</h3>
-            <p>Полная разборка, удаление пыли, смазка кулеров и нанесение термоинтерфейса Arctic MX-4.</p>
-            <p class="card__price">от 1 200 ₽</p>
+          <article class="card" itemscope itemtype="https://schema.org/Service">
+            <img src="images/cooling-clean.webp" alt="Чистка системы охлаждения ноутбука от пыли и замена термопасты" width="400" height="250" loading="lazy" itemprop="image">
+            <h3 itemprop="name">Чистка системы охлаждения и замена термопасты</h3>
+            <p itemprop="description">Полная разборка, удаление пыли, смазка кулеров и нанесение термоинтерфейса Arctic MX-4.</p>
+            <p class="card__price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <span itemprop="price" content="1200">от 1 200 ₽</span>
+              <meta itemprop="priceCurrency" content="RUB">
+            </p>
           </article>
 
-          <article class="card">
-            <img src="images/motherboard-repair.webp" alt="Пайка цепи питания на материнской плате ноутбука" width="400" height="250" loading="lazy">
-            <h3>Сложный ремонт материнских плат и разъемов</h3>
-            <p>Восстановление после залития жидкостью, пайка BGA-чипов, замена разъемов питания и USB Type-C.</p>
-            <p class="card__price">от 2 500 ₽</p>
+          <article class="card" itemscope itemtype="https://schema.org/Service">
+            <img src="images/motherboard-repair.webp" alt="Пайка цепи питания на материнской плате ноутбука" width="400" height="250" loading="lazy" itemprop="image">
+            <h3 itemprop="name">Сложный ремонт материнских плат и разъемов</h3>
+            <p itemprop="description">Восстановление после залития жидкостью, пайка BGA-чипов, замена разъемов питания и USB Type-C.</p>
+            <p class="card__price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <span itemprop="price" content="2500">от 2 500 ₽</span>
+              <meta itemprop="priceCurrency" content="RUB">
+            </p>
           </article>
 
-          <article class="card">
-            <img src="images/ssd-upgrade.webp" alt="Установка скоростного SSD накопителя и оперативной памяти в ноутбук" width="400" height="250" loading="lazy">
-            <h3>Апгрейд (установка SSD, ОЗУ) и настройка ПО</h3>
-            <p>Ускорение работы старого ноутбука в 3–5 раз, перенос данных, установка Windows и драйверов.</p>
-            <p class="card__price">от 900 ₽</p>
+          <article class="card" itemscope itemtype="https://schema.org/Service">
+            <img src="images/ssd-upgrade.webp" alt="Установка скоростного SSD накопителя и оперативной памяти в ноутбук" width="400" height="250" loading="lazy" itemprop="image">
+            <h3 itemprop="name">Апгрейд (установка SSD, ОЗУ) и настройка ПО</h3>
+            <p itemprop="description">Ускорение работы старого ноутбука в 3–5 раз, перенос данных, установка Windows и драйверов.</p>
+            <p class="card__price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <span itemprop="price" content="900">от 900 ₽</span>
+              <meta itemprop="priceCurrency" content="RUB">
+            </p>
           </article>
+
         </div>
       </div>
     </section>
@@ -171,14 +229,13 @@
   <footer id="contacts" class="footer">
     <div class="container footer__grid">
       <div>
-  <h2>Контакты и адрес сервиса</h2>
-  <p>г. Новосибирск, ул. Вокзальная магистраль, 16 (<a href="https://yandex.ru" target="_blank" rel="noopener">посмотреть на карте</a>)</p>
-  <p>Филиал Левый берег: пл. Карла Маркса, 7</p>
-  <p>Телефон: <a href="tel:+73832000000">+7 (383) 200-00-00</a></p>
-  <p>Email: <a href="mailto:info@sibnoutservice.ru">info@sibnoutservice.ru</a></p>
-  <p><a href="price-list.pdf" download>Скачать прайс-лист (PDF)</a></p>
-</div>
-
+        <h2>Контакты и адрес сервиса</h2>
+        <p>г. Новосибирск, ул. Вокзальная магистраль, 16 (<a href="https://yandex.ru" target="_blank" rel="noopener">посмотреть на карте</a>)</p>
+        <p>Филиал Левый берег: пл. Карла Маркса, 7</p>
+        <p>Телефон: <a href="tel:+73832000000">+7 (383) 200-00-00</a></p>
+        <p>Email: <a href="mailto:info@sibnoutservice.ru">info@sibnoutservice.ru</a></p>
+        <p><a href="price-list.pdf" download>Скачать прайс-лист (PDF)</a></p>
+      </div>
     </div>
   </footer>
 
